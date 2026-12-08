@@ -1,0 +1,277 @@
+{
+  "n_topics": 5,
+  "vocabulary_size_lda": 1972,
+  "vocabulary_size_lsa": 1972,
+  "lda": {
+    "perplexity": 1835.8,
+    "log_likelihood": -83569.43,
+    "topic_counts": {
+      "Topic 5: family, love, girl": 36,
+      "Topic 4: shakespeare, secret, fear": 36,
+      "Topic 3: god, series, old": 29,
+      "Topic 2: dark, human, old": 27,
+      "Topic 1: food, recipes, home": 22
+    },
+    "topics": [
+      {
+        "topic_id": 0,
+        "label": "Topic 1: food, recipes, home",
+        "top_terms": [
+          "food",
+          "recipes",
+          "home",
+          "love",
+          "kitchen",
+          "american",
+          "job",
+          "poetry"
+        ],
+        "weights": [
+          19.204,
+          18.2903,
+          15.205,
+          12.3059,
+          12.2,
+          11.203,
+          11.2007,
+          11.1598
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "Topic 2: dark, human, old",
+        "top_terms": [
+          "dark",
+          "human",
+          "old",
+          "little",
+          "summer",
+          "girl",
+          "celaena",
+          "leads"
+        ],
+        "weights": [
+          22.2047,
+          13.2026,
+          11.7909,
+          11.2021,
+          10.2034,
+          10.2008,
+          10.2,
+          10.1787
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "Topic 3: god, series, old",
+        "top_terms": [
+          "god",
+          "series",
+          "old",
+          "cookbook",
+          "graphic",
+          "city",
+          "identity",
+          "love"
+        ],
+        "weights": [
+          24.2024,
+          14.7189,
+          14.2607,
+          14.1965,
+          11.2022,
+          11.1863,
+          11.1693,
+          10.2365
+        ]
+      },
+      {
+        "topic_id": 3,
+        "label": "Topic 4: shakespeare, secret, fear",
+        "top_terms": [
+          "shakespeare",
+          "secret",
+          "fear",
+          "city",
+          "technology",
+          "times",
+          "love",
+          "lives"
+        ],
+        "weights": [
+          18.2016,
+          17.1996,
+          17.1964,
+          16.1995,
+          15.2006,
+          14.8205,
+          14.6365,
+          13.845
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "Topic 5: family, love, girl",
+        "top_terms": [
+          "family",
+          "love",
+          "girl",
+          "just",
+          "music",
+          "grace",
+          "friend",
+          "school"
+        ],
+        "weights": [
+          32.9314,
+          30.502,
+          23.2007,
+          18.4125,
+          17.2045,
+          13.2011,
+          13.1933,
+          12.9742
+        ]
+      }
+    ]
+  },
+  "lsa": {
+    "explained_variance_ratio_sum": 0.0518,
+    "explained_variance_per_topic": [
+      0.002,
+      0.0138,
+      0.0128,
+      0.0121,
+      0.0111
+    ],
+    "topic_counts": {
+      "Topic 1: love, family, old": 100,
+      "Topic 4: family, girl, poetry": 21,
+      "Topic 5: love, shakespeare, scott": 14,
+      "Topic 3: recipes, cookbook, flavor": 8,
+      "Topic 2: summer, camp, ripley": 7
+    },
+    "topics": [
+      {
+        "topic_id": 0,
+        "label": "Topic 1: love, family, old",
+        "top_terms": [
+          "love",
+          "family",
+          "old",
+          "girl",
+          "just",
+          "home",
+          "series",
+          "city"
+        ],
+        "weights": [
+          0.1665,
+          0.1344,
+          0.1237,
+          0.1088,
+          0.1082,
+          0.0894,
+          0.0887,
+          0.0871
+        ]
+      },
+      {
+        "topic_id": 1,
+        "label": "Topic 2: summer, camp, ripley",
+        "top_terms": [
+          "summer",
+          "camp",
+          "ripley",
+          "mal",
+          "lumberjanes",
+          "molly",
+          "average",
+          "recipes"
+        ],
+        "weights": [
+          0.2762,
+          0.213,
+          0.1714,
+          0.1714,
+          0.1685,
+          0.1668,
+          0.164,
+          0.1584
+        ]
+      },
+      {
+        "topic_id": 2,
+        "label": "Topic 3: recipes, cookbook, flavor",
+        "top_terms": [
+          "recipes",
+          "cookbook",
+          "flavor",
+          "baking",
+          "kitchen",
+          "free",
+          "summer",
+          "home"
+        ],
+        "weights": [
+          0.4222,
+          0.2548,
+          0.1555,
+          0.1491,
+          0.1327,
+          0.1222,
+          0.1191,
+          0.1158
+        ]
+      },
+      {
+        "topic_id": 3,
+        "label": "Topic 4: family, girl, poetry",
+        "top_terms": [
+          "family",
+          "girl",
+          "poetry",
+          "shakespeare",
+          "human",
+          "jack",
+          "old",
+          "collection"
+        ],
+        "weights": [
+          0.1747,
+          0.1739,
+          0.1657,
+          0.1521,
+          0.1494,
+          0.1403,
+          0.1337,
+          0.1237
+        ]
+      },
+      {
+        "topic_id": 4,
+        "label": "Topic 5: love, shakespeare, scott",
+        "top_terms": [
+          "love",
+          "shakespeare",
+          "scott",
+          "summer",
+          "human",
+          "music",
+          "happiness",
+          "father"
+        ],
+        "weights": [
+          0.2596,
+          0.1392,
+          0.1385,
+          0.1348,
+          0.1212,
+          0.1115,
+          0.1086,
+          0.1069
+        ]
+      }
+    ]
+  }
+}
