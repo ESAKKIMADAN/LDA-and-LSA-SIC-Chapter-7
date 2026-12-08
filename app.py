@@ -187,13 +187,12 @@ def main() -> None:
 
     st.write("")
 
-    tab_overview, tab_sentiment, tab_topics, tab_predict, tab_data = st.tabs(
+    tab_overview, tab_sentiment, tab_topics, tab_predict = st.tabs(
         [
             "Overview",
             "Sentiment Analysis",
             "LDA vs LSA Topics",
             "Live Predictor",
-            "Data Explorer",
         ]
     )
 
@@ -330,26 +329,6 @@ def main() -> None:
                 st.write("")
                 st.markdown("**Preprocessed Tokens**")
                 st.code(result["cleaned_text"] or "(no tokens remaining after stopword removal)")
-
-    with tab_data:
-        st.subheader("Raw vs Cleaned Dataset Explorer")
-        display_cols = [
-            "title",
-            "category",
-            "rating",
-            "sentiment_label",
-            "predicted_sentiment",
-            "lda_topic_label",
-            "lsa_topic_label",
-            "review_text",
-            "cleaned_text",
-        ]
-        st.dataframe(
-            filtered_df[display_cols],
-            use_container_width=True,
-            height=480,
-            hide_index=True,
-        )
 
 
 if __name__ == "__main__":
